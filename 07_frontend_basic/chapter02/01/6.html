@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        li:first-child{
+            color:red;
+        }
+        li:last-child{
+            color:blue;
+        }
+        /*li:nth-child(2),
+        li:nth-child(4),
+        li:nth-child(6){
+            background: grey;
+        }
+        li:nth-child(2n+1){
+            background: goldenrod;
+        }*/
+        ul *:nth-child(2n+1){
+            background: turquoise;
+        }
+    </style>
+    <ul>
+        <div>메뉴0</div>
+        <li>메뉴1</li>
+        <li>메뉴2</li>
+        <li>메뉴3</li>
+        <li>메뉴4</li>
+        <li>메뉴5</li>
+        <li>메뉴6</li>
+        <li>메뉴7</li>
+        <li>메뉴8</li>
+        <li>메뉴9</li>
+        <li>메뉴10</li>
+        <li>메뉴11</li>
+    </ul>
+</body>
+</html>

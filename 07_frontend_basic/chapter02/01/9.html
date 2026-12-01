@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        ul::before{
+            content: '첫번째';
+
+        }
+        ul::after{
+            content: '';
+        }
+        textarea::placeholder {
+            color: red;
+        }
+
+        .text::selection {
+            background: yellow;
+        }
+    </style>
+    <ul>
+        <li>메뉴1</li>
+        <li>메뉴2</li>
+        <li>메뉴3</li>
+        <li>메뉴4</li>
+    </ul>    
+
+    <textarea placeholder="자기소개를 입력하세요..." rows="5" cols="50"></textarea>
+
+    <div class="text">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero itaque, quisquam perferendis at ex modi, veniam voluptate ipsa error obcaecati voluptatem quas dolorum magnam labore accusamus quasi neque suscipit atque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut omnis saepe molestias ipsa sunt quod, explicabo eos laudantium dolorem dolor! Eius reprehenderit totam eaque nemo porro iste id pariatur architecto.
+    </div>
+</body>
+</html>
