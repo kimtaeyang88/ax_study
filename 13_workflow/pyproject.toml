@@ -9,12 +9,14 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "deepagents>=0.7.43",
+    "fastmcp>=4.2.6",
     "grandalf>=0.8",
     "ipykernel>=7.4.0",
     "langchain>=1.5.2",
     "langchain-core>=1.8.5",
     "langchain-openai>=1.8.5",
     "langgraph>=1.2.24",
+    "mcp>=2.3.0",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]
